@@ -1,4 +1,7 @@
+
 {
+  "homepage": "https://jeanpoolred.github.io/mi-app-react",
+
   "name": "registro-finca",
   "version": "0.1.0",
   "private": true,
@@ -17,7 +20,9 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+     "predeploy": "npm run build",
+  "deploy": "gh-pages -d build"
   },
   "eslintConfig": {
     "extends": [
@@ -42,4 +47,6 @@
     "postcss": "^8.5.6",
     "tailwindcss": "^4.1.17"
   }
+  
+
 }
